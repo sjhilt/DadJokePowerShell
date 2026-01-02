@@ -1,6 +1,6 @@
 # Dad Joke Fetcher
-# Author: Your Name
-# Date: January 1, 2026
+# Author: Stephen Hilt
+# Date: January 2, 2026
 # Description: This script fetches a random dad joke and displays it with emojis in both the console and a popup window.
 
 Add-Type -AssemblyName System.Windows.Forms
@@ -147,3 +147,4 @@ finally {
 
 # Note: Emoji rendering may vary depending on the system's font support and Windows version.
 # Some systems may display emojis in color, while others may show them in line art style.
+
