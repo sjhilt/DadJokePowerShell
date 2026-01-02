@@ -47,10 +47,6 @@ This PowerShell script fetches a random dad joke from an API and displays it wit
 5. A popup window appears with the joke and emojis.
 6. The script logs its actions for troubleshooting purposes.
 
-## Note on Emoji Rendering
-
-Emoji rendering may vary depending on your system's font support and Windows version. Some systems may display emojis in color, while others may show them in line art style.
-
 ## Troubleshooting
 
 If you encounter any issues:
@@ -58,27 +54,6 @@ If you encounter any issues:
 2. Ensure you have an active internet connection.
 3. Make sure you're running the script from the DadJokeFetcher directory.
 4. Verify that PowerShell 5.1 or later is installed on your system.
-
-## License
-
-This project is open source and available under the MIT License. See the [LICENSE](LICENSE) file for more details.
-
-## Contributing
-
-Contributions to this project are welcome! Here's how you can contribute:
-
-1. Fork the repository
-2. Create a new branch (`git checkout -b feature/AmazingFeature`)
-3. Make your changes
-4. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-5. Push to the branch (`git push origin feature/AmazingFeature`)
-6. Open a Pull Request
-
-Please ensure your code adheres to the existing style and includes appropriate comments.
-
-## Author
-
-Your Name
 
 ## Acknowledgments
 
@@ -91,10 +66,5 @@ Your Name
 - 1.1.0: Added emoji matching based on joke content and improved error handling
 - 1.2.0: Enhanced documentation and improved error handling
 
-## Future Enhancements
 
-- Add support for multiple joke APIs
-- Implement a GUI for easier user interaction
-- Create an option to save favorite jokes
 
-For any questions or suggestions, please open an issue in the GitHub repository.
